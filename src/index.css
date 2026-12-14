@@ -1,0 +1,48 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    background-color: #f4f4f5;
+    overflow-x: hidden;
+  }
+}
+
+/* Header Gradients */
+.header-gradient {
+  background: linear-gradient(180deg, #b80c0c 0%, #7a0000 100%);
+}
+
+.login-header-gradient {
+  background: linear-gradient(180deg, #d51010 0%, #860000 100%);
+}
+
+/* Beranda Promo Banners */
+.banner-dark {
+  background: linear-gradient(135deg, #690404 0%, #420101 100%);
+}
+
+.banner-red {
+  background: linear-gradient(135deg, #c91212 0%, #8f0808 100%);
+}
+
+/* Action Button Gradients */
+.checkout-btn-gradient {
+  background: linear-gradient(90deg, #d51010 0%, #990808 100%);
+}
+
+.btn-red-gradient {
+  background: linear-gradient(90deg, #d51010 0%, #8f0606 100%);
+}
+
+/* Hide Scrollbar Utility */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
