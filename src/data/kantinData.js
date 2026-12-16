@@ -16,7 +16,7 @@ export const kiosPilihan = [
     rating: 4.8,
     menu: 'Nasi Campur Komplit, Rawon Daging, Soto Ayam',
     harga: 15000,
-    gambar: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=400&q=80'
+    gambar: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=200&q=75&fm=webp'
   },
   {
     id: 2,
@@ -25,7 +25,7 @@ export const kiosPilihan = [
     rating: 4.9,
     menu: 'Geprek Sambal Korek Level 1-5, Es Teh Jumbo',
     harga: 13000,
-    gambar: 'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=400&q=80'
+    gambar: 'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=200&q=75&fm=webp'
   },
   {
     id: 3,
@@ -34,7 +34,7 @@ export const kiosPilihan = [
     rating: 4.7,
     menu: 'Mie Ayam Pangsit, Bakso Urat, Es Jeruk Segar',
     harga: 12000,
-    gambar: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=400&q=80'
+    gambar: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=200&q=75&fm=webp'
   },
   {
     id: 4,
@@ -43,7 +43,7 @@ export const kiosPilihan = [
     rating: 4.8,
     menu: 'Nasi Goreng Jawa, Mie Goreng, Kwetiau Spesial',
     harga: 14000,
-    gambar: 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=400&q=80'
+    gambar: 'https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=200&q=75&fm=webp'
   }
 ];
 
@@ -171,7 +171,7 @@ export const menus = [
     harga: 13000,
     requiredGroup: spicyGroup,
     hasAddons: true,
-    gambar: 'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80'
+    gambar: 'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=200&q=75&fm=webp'
   },
   {
     id: 2,
@@ -182,7 +182,7 @@ export const menus = [
     harga: 17000,
     requiredGroup: spicyGroup,
     hasAddons: true,
-    gambar: 'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80'
+    gambar: 'https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=200&q=75&fm=webp'
   },
   {
     id: 3,
@@ -193,7 +193,7 @@ export const menus = [
     harga: 20000,
     requiredGroup: spicyGroup,
     hasAddons: true,
-    gambar: 'https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80'
+    gambar: 'https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=200&q=75&fm=webp'
   },
   {
     id: 4,
@@ -204,7 +204,7 @@ export const menus = [
     harga: 3000,
     requiredGroup: teaGroup,
     hasAddons: false,
-    gambar: 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=600&q=80'
+    gambar: 'https://images.unsplash.com/photo-1556679343-c7306c1976bc?auto=format&fit=crop&w=200&q=75&fm=webp'
   },
   {
     id: 5,
@@ -215,7 +215,7 @@ export const menus = [
     harga: 5000,
     requiredGroup: tempGroup,
     hasAddons: false,
-    gambar: 'https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=600&q=80'
+    gambar: 'https://images.unsplash.com/photo-1613478223719-2ab802602423?auto=format&fit=crop&w=200&q=75&fm=webp'
   },
   {
     id: 6,
@@ -226,7 +226,7 @@ export const menus = [
     harga: 8000,
     requiredGroup: null,
     hasAddons: false,
-    gambar: 'https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=600&q=80'
+    gambar: 'https://images.unsplash.com/photo-1541592106381-b31e9677c0e5?auto=format&fit=crop&w=200&q=75&fm=webp'
   },
   {
     id: 7,
@@ -237,6 +237,6 @@ export const menus = [
     harga: 10000,
     requiredGroup: spicyGroup,
     hasAddons: true,
-    gambar: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80'
+    gambar: 'https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=200&q=75&fm=webp'
   }
 ];

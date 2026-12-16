@@ -80,6 +80,10 @@ export default function KiosCard({ kios, variant = 'featured' }) {
       <img
         src={kios.gambar}
         alt={kios.alt || kios.nama}
+        width="92"
+        height="92"
+        loading="lazy"
+        decoding="async"
         className="w-[84px] h-[84px] md:w-[92px] md:h-[92px] rounded-xl object-cover shrink-0 bg-gray-100"
       />
       <div className="flex-1 min-w-0 flex flex-col justify-between">

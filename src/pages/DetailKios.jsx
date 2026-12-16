@@ -187,8 +187,12 @@ export default function DetailKios() {
           <div className="bg-white rounded-2xl md:rounded-3xl shadow-sm overflow-hidden border border-gray-100 md:grid md:grid-cols-12">
             <div className="relative h-[185px] md:h-[260px] md:col-span-5 bg-gray-900">
               <img
-                src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=900&q=80"
+                src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=640&q=75&fm=webp"
                 alt="Kantin 2 Ayam Geprek"
+                width="640"
+                height="360"
+                fetchPriority="high"
+                decoding="async"
                 className="w-full h-full object-cover"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-black/10" />
@@ -380,6 +384,10 @@ export default function DetailKios() {
                   <img
                     src={item.gambar}
                     alt={item.nama}
+                    width="96"
+                    height="96"
+                    loading="lazy"
+                    decoding="async"
                     className="w-[82px] h-[82px] md:w-[96px] md:h-[96px] rounded-xl object-cover shrink-0 bg-gray-100 self-center"
                   />
                 </article>
