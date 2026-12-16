@@ -67,7 +67,7 @@ export default function DetailKios() {
             </h1>
             <div className="flex items-center gap-1.5 mt-0.5">
               <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
-              <span className="text-[11.5px] text-gray-500 font-medium">
+              <span className="text-[11.5px] text-gray-700 font-medium">
                 Buka sekarang
               </span>
             </div>
@@ -232,12 +232,12 @@ export default function DetailKios() {
                   <h2 className="text-[19px] md:text-[26px] font-bold text-gray-900">
                     Kantin 2 - Ayam Geprek
                   </h2>
-                  <span className="bg-emerald-50 border border-emerald-200 text-emerald-600 text-[11.5px] md:text-[12.5px] font-semibold px-2.5 py-0.5 md:px-3 md:py-1 rounded-md shrink-0">
+                  <span className="bg-emerald-50 border border-emerald-200 text-emerald-800 text-[11.5px] md:text-[12.5px] font-semibold px-2.5 py-0.5 md:px-3 md:py-1 rounded-md shrink-0">
                     Buka
                   </span>
                 </div>
 
-                <p className="hidden md:block text-[14px] text-gray-500 mt-2">
+                <p className="hidden md:block text-[14px] text-gray-600 mt-2">
                   Spesialis ayam geprek sambal korek &amp; sambal bawang level 1–5, keju mozarella leleh, penyetan, serta minuman segar jumbo favorit mahasiswa Untag.
                 </p>
 
@@ -259,8 +259,8 @@ export default function DetailKios() {
                     <circle cx="12" cy="11" r="2" />
                   </svg>
                   <span className="font-medium text-gray-800">Kantin Untag</span>
-                  <span className="text-gray-400">•</span>
-                  <span className="text-gray-500">5-10 mnt estimasi saji</span>
+                  <span className="text-gray-600">•</span>
+                  <span className="text-gray-600">5-10 mnt estimasi saji</span>
                 </div>
               </div>
 
@@ -344,7 +344,7 @@ export default function DetailKios() {
           </h3>
 
           {filteredMenus.length === 0 ? (
-            <div className="bg-white rounded-2xl p-8 text-center text-gray-400 text-sm border border-gray-100">
+            <div className="bg-white rounded-2xl p-8 text-center text-gray-600 text-sm border border-gray-100">
               Menu tidak ditemukan.
             </div>
           ) : (
@@ -360,7 +360,7 @@ export default function DetailKios() {
                       <h4 className="text-[14.5px] md:text-[15.5px] font-bold text-gray-900 leading-snug">
                         {item.nama}
                       </h4>
-                      <p className="text-[12px] md:text-[13px] text-gray-500 mt-1">
+                      <p className="text-[12px] md:text-[13px] text-gray-700 md:text-gray-600 mt-1">
                         {item.deskripsi}
                       </p>
                     </div>

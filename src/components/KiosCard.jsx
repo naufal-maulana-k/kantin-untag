@@ -36,12 +36,12 @@ export default function KiosCard({ kios, variant = 'featured' }) {
               <h3 className="text-[15px] font-bold text-gray-900 truncate">
                 {kios.nama}
               </h3>
-              <div className="flex items-center gap-1 text-[12px] font-bold text-amber-500 shrink-0">
+              <div className="flex items-center gap-1 text-[12px] font-bold text-amber-700 shrink-0">
                 <span>★</span>
                 <span>{kios.rating}</span>
               </div>
             </div>
-            <p className="text-[11.5px] text-gray-500 truncate mt-1">
+            <p className="text-[11.5px] text-gray-700 truncate mt-1">
               {kios.menu}
             </p>
           </div>
@@ -52,8 +52,8 @@ export default function KiosCard({ kios, variant = 'featured' }) {
                 Mulai {formatRupiah(kios.harga)}
               </span>
               {isOpen ? (
-                <span className="inline-flex items-center gap-1 bg-emerald-50 text-emerald-600 text-[10.5px] font-semibold px-2 py-0.5 rounded-full">
-                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />
+                <span className="inline-flex items-center gap-1 bg-emerald-50 text-emerald-800 text-[10.5px] font-semibold px-2 py-0.5 rounded-full">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-600" />
                   Buka
                 </span>
               ) : (
@@ -92,17 +92,17 @@ export default function KiosCard({ kios, variant = 'featured' }) {
             <h3 className="text-[14.5px] font-bold text-gray-900 leading-snug">
               {kios.nama}
             </h3>
-            <div className="flex items-center gap-0.5 text-[12px] font-semibold text-amber-500 shrink-0">
+            <div className="flex items-center gap-0.5 text-[12px] font-semibold text-amber-700 shrink-0">
               <span>★</span>
               <span>{kios.rating}</span>
             </div>
           </div>
-          <p className="text-[12px] text-gray-500 truncate mt-1">{kios.menu}</p>
+          <p className="text-[12px] text-gray-700 truncate mt-1">{kios.menu}</p>
         </div>
         <div className="flex items-center justify-between gap-2 mt-2.5">
           <div className="text-[13.5px] font-bold text-[#b80c0c]">
             {formatRupiah(kios.harga)}{' '}
-            <span className="text-[11px] font-normal text-gray-500">/porsi</span>
+            <span className="text-[11px] font-normal text-gray-700">/porsi</span>
           </div>
           <button
             type="button"

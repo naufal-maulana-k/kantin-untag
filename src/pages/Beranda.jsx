@@ -116,7 +116,7 @@ export default function Beranda() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Cari nasi goreng, ayam geprek, atau Kantin 1–15"
-              className="w-full text-[13px] text-gray-700 placeholder-gray-400 outline-none bg-transparent truncate"
+              className="w-full text-[13px] text-gray-700 placeholder-gray-600 outline-none bg-transparent truncate"
             />
             <button
               type="button"
@@ -175,7 +175,7 @@ export default function Beranda() {
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
                   placeholder="Cari nasi goreng, ayam geprek, atau Kantin 1–15"
-                  className="w-full text-[14px] text-gray-800 placeholder-gray-400 outline-none bg-transparent"
+                  className="w-full text-[14px] text-gray-800 placeholder-gray-600 outline-none bg-transparent"
                 />
                 <button
                   type="button"
@@ -223,7 +223,7 @@ export default function Beranda() {
                   <h2 className="text-[13.5px] md:text-[15px] font-bold text-gray-900 leading-tight truncate">
                     Pesanan Aktif - {activeKiosShort}
                   </h2>
-                  <p className="text-[11.5px] md:text-[13px] text-gray-500 mt-0.5 truncate">
+                  <p className="text-[11.5px] md:text-[13px] text-gray-700 md:text-gray-600 mt-0.5 truncate">
                     Sedang Dimasak | Estimasi 10 mnt
                   </p>
                 </div>
@@ -400,7 +400,7 @@ export default function Beranda() {
           </div>
 
           {filteredKios.length === 0 ? (
-            <div className="bg-white rounded-2xl p-8 text-center text-gray-500 text-sm shadow-sm border border-gray-100">
+            <div className="bg-white rounded-2xl p-8 text-center text-gray-600 text-sm shadow-sm border border-gray-100">
               Tidak ada kios yang cocok dengan kata kunci &ldquo;{search}&rdquo;.
             </div>
           ) : (

@@ -166,7 +166,7 @@ export default function Jelajah() {
               value={search}
               onChange={(e) => setSearch(e.target.value)}
               placeholder="Cari nasi goreng, ayam geprek, atau Kantin 1–15..."
-              className="w-full text-[13px] text-gray-700 placeholder-gray-400 outline-none bg-transparent truncate"
+              className="w-full text-[13px] text-gray-700 placeholder-gray-600 outline-none bg-transparent truncate"
             />
           </div>
         </div>
@@ -257,7 +257,7 @@ export default function Jelajah() {
                   value={search}
                   onChange={(e) => setSearch(e.target.value)}
                   placeholder="Cari nasi goreng, ayam geprek, atau Kantin 1–15..."
-                  className="w-full text-[13.5px] text-gray-800 placeholder-gray-400 outline-none bg-transparent"
+                  className="w-full text-[13.5px] text-gray-800 placeholder-gray-600 outline-none bg-transparent"
                 />
               </div>
             </div>
@@ -299,7 +299,7 @@ export default function Jelajah() {
                   );
                 })}
               </div>
-              <span className="text-[13px] text-gray-500 font-medium">
+              <span className="text-[13px] text-gray-600 font-medium">
                 Menampilkan {filteredList.length} kios
               </span>
             </div>
@@ -309,17 +309,17 @@ export default function Jelajah() {
               <h2 className="text-[16px] font-bold text-gray-900">
                 Daftar Kios Kantin Untag
               </h2>
-              <span className="text-[11.5px] text-gray-500 font-medium">
+              <span className="text-[11.5px] text-gray-700 font-medium">
                 {filteredList.length} kios
               </span>
             </div>
 
             {filteredList.length === 0 ? (
-              <div className="bg-white rounded-2xl p-8 text-center text-gray-500 text-sm shadow-sm border border-gray-100">
+              <div className="bg-white rounded-2xl p-8 text-center text-gray-600 text-sm shadow-sm border border-gray-100">
                 <p className="font-semibold text-gray-800">
                   Tidak ada kios yang cocok
                 </p>
-                <p className="text-xs text-gray-400 mt-1 mb-3">
+                <p className="text-xs text-gray-700 mt-1 mb-3">
                   Coba kurangi atau reset filter yang dipilih.
                 </p>
                 <button
